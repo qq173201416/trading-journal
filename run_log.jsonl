@@ -8557,3 +8557,5 @@
 {"type": "ticker", "ticker": "NKE", "status": "api_error", "market_trend": "down", "mag7_breadth": null, "market_state": "CAUTION", "ts": "2026-12-09T13:45:27-05:00", "routine_version": "v21.1", "run_log_schema": 1}
 {"type": "ticker", "ticker": "WULF", "status": "api_error", "market_trend": "down", "mag7_breadth": null, "market_state": "CAUTION", "ts": "2026-12-09T13:45:27-05:00", "routine_version": "v21.1", "run_log_schema": 1}
 {"type": "ticker", "ticker": "CCJ", "status": "api_error", "market_trend": "down", "mag7_breadth": null, "market_state": "CAUTION", "ts": "2026-12-09T13:45:27-05:00", "routine_version": "v21.1", "run_log_schema": 1}
+{"type": "watchlist_ticker", "ticker": "AVGO", "status": "api_error", "ts": "2026-12-09T13:45:27-05:00", "routine_version": "v21.1", "run_log_schema": 1}
+{"type": "watchlist_ticker", "ticker": "SPCX", "status": "api_error", "ts": "2026-12-09T13:45:27-05:00", "routine_version": "v21.1", "run_log_schema": 1}
