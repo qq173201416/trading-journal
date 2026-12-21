@@ -142,3 +142,19 @@
 {"type":"weekly","date":"2026-12-14","ticker":"NKE","grade":"YELLOW","thesis_hit":[]}
 {"type":"weekly","date":"2026-12-14","ticker":"WULF","grade":"YELLOW","thesis_hit":[]}
 {"type":"weekly","date":"2026-12-14","ticker":"CCJ","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"TSM","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"SKHY","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"ORCL","grade":"RED","thesis_hit":["RPO(剩余履约义务)环比下降,或主要 AI 客户合同被披露取消、缩减或延期"]}
+{"type":"weekly","date":"2026-12-21","ticker":"NVDA","grade":"RED","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"NOW","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"MSFT","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"INFQ","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"ACMR","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"BE","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"QCOM","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"VST","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"GRAB","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"GOOG","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"NKE","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"WULF","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-21","ticker":"CCJ","grade":"YELLOW","thesis_hit":[]}
