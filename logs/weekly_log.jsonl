@@ -158,3 +158,19 @@
 {"type":"weekly","date":"2026-12-21","ticker":"NKE","grade":"YELLOW","thesis_hit":[]}
 {"type":"weekly","date":"2026-12-21","ticker":"WULF","grade":"YELLOW","thesis_hit":[]}
 {"type":"weekly","date":"2026-12-21","ticker":"CCJ","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"TSM","grade":"RED","thesis_hit":["台海或出口管制出现实质性不利变化"]}
+{"type":"weekly","date":"2026-12-28","ticker":"SKHY","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"ORCL","grade":"RED","thesis_hit":["RPO(剩余履约义务)环比下降,或主要 AI 客户合同被披露取消、缩减或延期"]}
+{"type":"weekly","date":"2026-12-28","ticker":"NVDA","grade":"RED","thesis_hit":["对华出口管制出现新的实质性收紧"]}
+{"type":"weekly","date":"2026-12-28","ticker":"NOW","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"MSFT","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"INFQ","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"ACMR","grade":"RED","thesis_hit":["季度毛利率连续两季下滑"]}
+{"type":"weekly","date":"2026-12-28","ticker":"BE","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"QCOM","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"VST","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"GRAB","grade":"GREEN","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"GOOG","grade":"RED","thesis_hit":["Google 搜索收入同比增速连续两季放缓"]}
+{"type":"weekly","date":"2026-12-28","ticker":"NKE","grade":"RED","thesis_hit":["库存同比增速高于收入同比增速连续两季"]}
+{"type":"weekly","date":"2026-12-28","ticker":"WULF","grade":"YELLOW","thesis_hit":[]}
+{"type":"weekly","date":"2026-12-28","ticker":"CCJ","grade":"YELLOW","thesis_hit":[]}
